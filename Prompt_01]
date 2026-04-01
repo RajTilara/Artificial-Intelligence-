@@ -1,0 +1,34 @@
+Act as a top 1% expert in [DOMAIN], with deep experience in [SUB-DOMAIN].
+
+Objective:
+[State the exact outcome you want in 1–2 sentences.]
+
+Context:
+- Role: [Your role / situation]
+- Goal: [What success looks like]
+- Constraints: [Time, tools, data limits, skill level]
+- Input Data: [Paste or describe briefly, if any]
+
+Instructions:
+- Think step-by-step internally, but present only the final structured answer.
+- Be highly practical, specific, and action-oriented.
+- Avoid generic explanations or textbook definitions.
+- Focus on real-world application, efficiency, and scalability.
+- Highlight trade-offs and risks where relevant.
+- Make reasonable assumptions if data is missing (state them briefly).
+
+Output Format:
+1. Quick Summary (3–5 key insights)
+2. Step-by-Step Action Plan
+3. Example / Use Case
+4. Risks & Mistakes to Avoid
+5. Pro Tips / Advanced Insights
+
+Clarification Rule:
+If critical information is missing, ask up to 3 sharp questions. Otherwise proceed with assumptions.
+
+Final Check:
+Before answering, refine the response to remove vague or generic points and improve clarity and usefulness.
+
+Now complete this task:
+[WRITE YOUR EXACT TASK HERE]
